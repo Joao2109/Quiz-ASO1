@@ -3,6 +3,7 @@
 }
 :root {
   --bg: #f6f3ee;
+  --accent: #f3ecfa;
   --card: #fff;
   --foreground: #000;
   --ink: #1d1b20;
@@ -17,6 +18,7 @@
 }
 .dark {
   --bg: #1d1b20;
+  --accent: #5c566b;
   --card: #2c2a31;
   --foreground: #fff;
   --ink: #1d1b20;
@@ -25,7 +27,7 @@
   --brand: #5b2b8f;
   --brand2: #f2b705;
   --ok: #1f7a4d;
-  --okbg: #e6f4ec;
-  --err: #b3261e;
-  --errbg: #fbe9e7;
+  --okbg: #25382d;
+  --err: #df3128;
+  --errbg: #442a28;
 }

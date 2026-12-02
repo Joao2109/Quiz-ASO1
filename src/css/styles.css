@@ -123,6 +123,8 @@ button.sel {
 }
 .op {
   display: flex;
+  color: var(--foreground);
+  background: transparent;
   gap: 12px;
   align-items: flex-start;
   text-align: left;
@@ -139,7 +141,7 @@ button.sel {
 }
 .op.on {
   border-color: var(--brand);
-  background: #f3ecfa;
+  background: var(--accent);
 }
 .op.on b {
   background: var(--brand);
@@ -204,7 +206,8 @@ button.sel {
   margin-top: 12px;
   padding: 12px 14px;
   border-radius: 10px;
-  background: #faf7f1;
+  color: var(--foreground);
+  background: var(--accent);
   border-left: 4px solid var(--brand2);
   font-size: 15px;
 }

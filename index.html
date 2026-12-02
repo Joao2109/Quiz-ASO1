@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quiz — Administração de Sistemas Operacionais I</title>
+    <link rel="stylesheet" href="src/css/setup.css" />
+    <link rel="stylesheet" href="src/css/styles.css" />
+    <style></style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <small>Grau Técnico • Curso Técnico em TI</small>
+        <h1>Quiz — Administração de Sistemas Operacionais I</h1>
+      </div>
+    </header>
+    <main>
+      <section id="inicio" class="card">
+        <label class="f" for="nome">Seu nome completo</label>
+        <input
+          id="nome"
+          type="text"
+          autocomplete="name"
+          placeholder="Digite seu nome"
+        />
+        <p style="margin: 18px 0 0; font-weight: 600">Escolha o quiz</p>
+        <div class="provas" id="lista"></div>
+        <p style="color: var(--muted); font-size: 14px; margin: 14px 0 0">
+          São 10 questões de múltipla escolha (A a E). A correção aparece
+          somente depois que você enviar todas as respostas.
+        </p>
+        <div class="nav">
+          <span></span
+          ><button class="primary" id="começar" disabled>Começar</button>
+        </div>
+      </section>
+
+      <section id="quiz" class="card hide">
+        <div class="meta">
+          <span id="qtitulo"></span><span id="qcont"></span>
+        </div>
+        <div class="bar"><i id="prog"></i></div>
+        <div class="q" id="qtexto"></div>
+        <div class="ops" id="qops"></div>
+        <div class="nav">
+          <button id="ant">← Anterior</button
+          ><button class="primary" id="prox">Próxima →</button>
+        </div>
+        <p
+          id="aviso"
+          role="status"
+          style="color: var(--err); font-weight: 600; margin: 12px 0 0"
+        ></p>
+        <div class="mapa" id="mapa"></div>
+      </section>
+
+      <section id="fim" class="hide">
+        <div class="card">
+          <div class="meta">
+            <span id="rnome"></span><span id="rdata"></span>
+          </div>
+          <p class="nota" id="rnota"></p>
+          <p id="rmsg" style="margin: 0"></p>
+          <div class="nav">
+            <button id="refazer">Refazer</button
+            ><button class="primary" id="outro">Escolher outro quiz</button>
+          </div>
+        </div>
+        <div id="revisao"></div>
+      </section>
+      <div id="theme-container" class="theme-container">
+        <button id="theme-toggle" aria-label="Alternar tema">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-sun preview-icon"
+            id="sun-icon"
+          >
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2" />
+            <path d="M12 20v2" />
+            <path d="m4.93 4.93 1.41 1.41" />
+            <path d="m17.66 17.66 1.41 1.41" />
+            <path d="M2 12h2" />
+            <path d="M20 12h2" />
+            <path d="m6.34 17.66-1.41 1.41" />
+            <path d="m19.07 4.93-1.41 1.41" />
+          </svg>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-moon preview-icon hide"
+            id="moon-icon"
+          >
+            <path
+              d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"
+            />
+          </svg>
+        </button>
+      </div>
+    </main>
+    <script src="src/js/main.js"></script>
+  </body>
+</html>

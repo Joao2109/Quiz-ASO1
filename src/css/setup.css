@@ -1,0 +1,31 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  --bg: #f6f3ee;
+  --card: #fff;
+  --foreground: #000;
+  --ink: #1d1b20;
+  --muted: #6b6672;
+  --line: #e4dfd6;
+  --brand: #5b2b8f;
+  --brand2: #f2b705;
+  --ok: #1f7a4d;
+  --okbg: #e6f4ec;
+  --err: #b3261e;
+  --errbg: #fbe9e7;
+}
+.dark {
+  --bg: #1d1b20;
+  --card: #2c2a31;
+  --foreground: #fff;
+  --ink: #1d1b20;
+  --muted: #b1a6c0;
+  --line: #e4dfd6;
+  --brand: #5b2b8f;
+  --brand2: #f2b705;
+  --ok: #1f7a4d;
+  --okbg: #e6f4ec;
+  --err: #b3261e;
+  --errbg: #fbe9e7;
+}
